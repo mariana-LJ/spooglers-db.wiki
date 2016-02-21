@@ -1,3 +1,13 @@
+# Table of Contents
+**[Introduction](#introduction)**
+**[Structure of the App Engine Project](#structure-of-the-app-engine-project)**
+**[Development Process](#development-process)**
+**[Using Datastore to Store Members' Information](#using-datastore-to-store-members'-information)**
+**[The Membership Intake Form](#the-membership-intake-form)**
+**[The Admin Page](#the-admin-page)**
+**[Costs of Using Google's App Engine Services](#costs-of-using-google's-app-engine-services)**
+**[Improvements](#improvements)**
+
 # Introduction
 
 The purpose of this project is to build a Database-like application to automate the process of adding new members to 
@@ -40,15 +50,50 @@ keep track of membership for this group. It is divided in two web pages: the mem
 # Structure of the App Engine Project
 
 ## Files and Folders
-## admin.css
-## form.css
-## admin.js
-## common.js
-## form.js
-## jquery.validate.js
-## jquery-1.11.3.js
+## 01_imgs Folder
+## javascript_files Folder
+### css Folder
+#### admin.css
+#### form.css
+### admin.js
+### common.js
+### form.js
+### jquery.validate.js
+### jquery-1.11.3.js
+## spooglers-db.wiki Folder
+### Home.md
 ## .gitignore
-## __init__.py
-## 
+## \__init__.py
+## admin.html
+## admin.py
+## app.yaml
+## confirmation.html
+## csv_parser.py
+## form.html
+## index.yaml
+## languages.py
+## LICENSE
+## main.html
+## main.py
+## models.py
+## test_validation.html
 
+## Configuration of the App Engine Project
 
+## Libraries Used
+
+# Development Process
+
+# Using Datastore to Store Members' Information
+## The Spoogler Entity
+## Updating Entities Stored in the Datastore
+### Adding properties
+### Removing properties
+
+# The Membership Intake Form
+
+# The Admin Page
+
+# Costs of Using Google's App Engine Services
+
+# Improvements
