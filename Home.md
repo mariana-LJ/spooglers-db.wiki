@@ -26,16 +26,49 @@ necessary adjustments will be made to this flowchart to reflect changes in the d
 ![flowchart](https://github.com/mariana-LJ/spooglers-db/blob/master/01_imgs/Spooglers_DB_Flowchart_08162015.png)
 
 This application is developed using Google App Engine with Python and Datastore and it is meant to be a database to 
-keep track of membership for this group. It is divided in two web pages: the membership intake form and the Admin page.
+keep track of membership for this group. It is divided in two main web pages: the membership intake form and the Admin 
+page.
 
 ### The Membership Intake Form
 
+This is the new intake form to take members in. It can be found at 
+[https://baspooglers.appspot.com/signup](https://baspooglers.appspot.com/signup). The application will ask the user to 
+select her Google account in order to view the page. As of today, there exists a bug that prevents a user logged in 
+with more than 5 Google accounts to access a page created with Google App Engine. A solution to this bug has not been 
+implemented and it is recommended that the user either logs off of most of her accounts or access the page via 
+incognito mode in her browser.
+
+The form contains 15 questions and four of them are required. The required questions are:
+1. Spoogler's Full Name
+2. Spoogler's primary email
+3. Googler's ldap
+4. If you have children or if you are expecting, would you like to join our Facebook KidsZone group?
 
 ### The Admin Page
 
+This is a group management page for the ambassadors of the group. It requires admin privileges to be accessed and 
+these privileges are given through the Google App Engine developer's console.
+
+Within this page the ambassadors are able to view the members' information. There are different filters that can be 
+applied to the members' data such that language, time in the area, region, country, etc.
+
 ### Google App Engine with Python
 
+As mentioned above, the Google App Engine is the set of development and hosting tools used in this project. Among the 
+programming languages supported by App Engine, Python was selected to speed up the development process.
+ 
+There are some restrictions on using App Engine for free and some fees can be expected if the application starts to 
+consume a lot of resources (e.g., thousands of writes to the server or tens of thousands of requests on a single day). 
+At this time, however, this application does not consume a lot of resources and it won't cost anything to the group. 
+
 ### Datastore
+
+Two options were considered to store members' information into a database: SQL and Datastore. Datastore was selected 
+because unlike SQL, it does not require a fee in order to use its services. Datastore is a schemaless database that 
+uses either the DB or [NDB API](https://cloud.google.com/appengine/docs/python/ndb/) to store and manipulate 
+information. This project uses the NDB API and through this API, a series of data structures called entities are 
+generated to store users' information. Each entity corresponds to a specific user and it can have several properties 
+that characterize a user. For each member of this group there is an entity called Spoogler.
 
 # Structure of the App Engine Project
 
@@ -84,6 +117,15 @@ keep track of membership for this group. It is divided in two web pages: the mem
 ### Removing properties
 
 # The Membership Intake Form
+
+The Googler's ldap is required in order to send a confirmation email to the Googler before accepting a new member.
+
+It was decided to make the last question as required due to the large number of users that were asking to be added to 
+the Facebook KidsZone group after being accepted as members.
+
+If a new member selects *United States of America* as her country of origin, a new question will appear below asking 
+her to select a U.S. state. Currently there are 244 countries listed in the form below the question *Spoogler's 
+country of origin*
 
 # The Admin Page
 
