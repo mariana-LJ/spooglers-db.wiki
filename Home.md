@@ -39,10 +39,10 @@ implemented and it is recommended that the user either logs off of most of her a
 incognito mode in her browser.
 
 The form contains 15 questions and four of them are required. The required questions are:
-1. Spoogler's Full Name
-2. Spoogler's primary email
-3. Googler's ldap
-4. If you have children or if you are expecting, would you like to join our Facebook KidsZone group?
+1. Spoogler's Full Name  
+2. Spoogler's primary email  
+3. Googler's ldap  
+4. If you have children or if you are expecting, would you like to join our Facebook KidsZone group?  
 
 ### The Admin Page
 
@@ -72,13 +72,51 @@ that characterize a user. For each member of this group there is an entity calle
 
 # Structure of the App Engine Project
 
+All the files and folders of this project are contained inside the *spooglers-db* folder. This section explains the 
+file and folder structure of this project such that the current developer can better understand it.
+
 ## Files and Folders
+
+Inside the *spooglers-db* folder there are three sub folders: the *01_imgs*, the *javascript_files*, and the 
+*spooglers-db.wiki*. There are files that are directly inside the *spooglers-db* folder which are described at the end 
+of this subsection. 
+
 ### 01_imgs Folder
+
+The most important image is the flowchart that explains the flow of the project. The *Spooglers_DB_Flowchart.dia* is 
+a [Dia file](http://dia-installer.de/) that can be modified according to the requirements of this project. 
+
 ### javascript_files Folder
+
+As its name indicates, it contains the javascript files needed to control the appearance and some of the behavior of 
+the web pages of the project.
+
 #### css Folder
+
+This folder contains two files: the *admin.css* and the *form.css*
+
 ##### admin.css
+
+This file contains a single instruction to avoid breaking the contents of a cell inside an HTML table into more than 
+one line.
+
 ##### form.css
+
+It contains the definition of four classes:
+1. *.error*: Defines a red color to use on any element that indicates an error occurred  
+2. *.important*: Uses the same red color and indicates that any characters written using this class should be italic. 
+It is used to emphasize important instructions or messages inside the intake form.  
+3. *.required*: Defines a blue color and indicates that any character written using this class should be bold. This 
+class is used to indicate required information in the intake form. As red was used to emphasize or indicate errors, 
+blue was selected to distinguish required elements.
+4. *.informative*: This class defines a green color to be used whenever some text needs to be emphasized without being 
+as critic as an important message or an error message. It is currently not used to avoid overwhelming the user of the 
+intake form.
+
 #### admin.js
+
+
+
 #### common.js
 #### form.js
 #### jquery.validate.js
