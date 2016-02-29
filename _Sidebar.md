@@ -2,7 +2,7 @@
 &nbsp;&nbsp;[Objective](##objective)  
 &nbsp;&nbsp;[Overview](##overview)  
 **[Structure of the App Engine Project](#structure-of-the-app-engine-project)**  
-&nbsp;&nbsp;[Files and Folders](##files-and-folders)  
+&nbsp;&nbsp;[Files and Folders](#files-and-folders)  
 &nbsp;&nbsp;[Configuration of the App Engine Project](##configuration-of-the-app-engine-project)  
 &nbsp;&nbsp;[Libraries Used](##libraries-used)  
 **[Development Process](#development-process)**  
