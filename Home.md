@@ -148,13 +148,36 @@ with a valid email address.
 2. Show a text box for the user to fill out if the option "Other" is selected among the options for address: The user 
 is prompted to choose one of the [Bay Area regions](https://en.wikipedia.org/wiki/San_Francisco_Bay_Area#Sub-regions) 
 as her address. If the user's region is not on the list of options, the user can choose "Other" and specify in the text 
-box shown below what is the name of the region in which she is residing.
+box shown below what is the name of the region in which she is residing.  
+3. Show a text box for the user to fill out if the option "Other" is selected among the language options: This is the 
+same functionality as in 2. If the user's native language is not in the provided list, then the user chooses "Other" 
+and fills out manually the name of her native language in the text box that appear below the question. 
 
 #### jquery.validate.js
+
+This file contains the jQuery Validation Plugin to validate the required fields when the form is submitted.  
+
 #### jquery-1.11.3.js
+
+This is the jQuery JavaScript Library.   
+
 ### spooglers-db.wiki Folder
+
+This folder contains the wiki files. The wiki of this project explains the structure, choices, and logic behind it.  
+
 #### Home.md
+
+The main page of the wiki is called Home. It contains all the descriptions and explanations that make up the wiki of 
+the project.  
+
 #### \_Sidebar.md
+
+Since there is no easy way to generate a table of contents for the wiki in the Markup language used inside GitHub, this 
+sidebar provides the names of the main sections and subsections of the wiki with their corresponding links. It is 
+displayed to the right of the text of the wiki and it serves as a table of contents.
+
+
+
 ### .gitignore
 ### \__init__.py
 ### admin.html
